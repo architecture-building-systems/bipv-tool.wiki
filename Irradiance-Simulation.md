@@ -1,6 +1,6 @@
 # Installation
 
-Daysim Installation Guide
+[[Daysim Installation Guide]]
 
 
 # Preparing Simulation
