@@ -1,7 +1,7 @@
 [[Home]]
 
-* Irradiance Simulation
+* [[Irradiance Simulation]]
 
-* Layout Optimzation
+* [[Layout Optimzation]]
 
-* Electrical Simulation
+* [[Electrical Simulation]]
