@@ -1,10 +1,8 @@
 # Installation
 
-At first, install Daysim and the Daysim/Python interface.
+* At first, install Daysim and the Daysim/Python interface. [[Daysim Installation Guide]]
 
-[[Daysim Installation Guide]]
-
-Then download the bipv-tool.
+* Then download the bipv-tool.
 
 
 # Preparing Simulation
