@@ -2,6 +2,6 @@
 
 * [[Irradiance Simulation]]
 
-* [[Layout Optimzation]]
+* [[Layout Optimization]]
 
 * [[Electrical Simulation]]
