@@ -2,7 +2,7 @@
 
 * [[Irradiance Simulation]]
 
-* * [[Daysim Installation Guide]]
+ * [[Daysim Installation Guide]]
 
 * [[Layout Optimization]]
 
