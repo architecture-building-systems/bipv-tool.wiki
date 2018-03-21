@@ -29,6 +29,6 @@ _The main parameters to change in the __background_geometries.csv__ file are the
 ## Output
 The main output, which is a file with an irradiance value for each hour of the year for each sensor point can be found in __project_folder/results__
 The individual output files from the daysim simulation can be found in __project_folder/output/sen_dir/res/sen_dir.ill__ or __direct_project_folder/output/sen_dir/res/sen_dir.ill__.
-Depending on your further analysis, copy the required output (aoi_corrected, not_corrected, direct_only) into the input folders of the string_optimisation or the electrical simulation.
+Depending on your further analysis, copy the required output (aoi_corrected, not_corrected, direct_only) into the input folders of the [[Layout optimization]] or the [[Electrical simulation]].
 
 
