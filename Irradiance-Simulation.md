@@ -1,11 +1,11 @@
-# Installation
+## Installation
 
 * At first, install Daysim and the Daysim/Python interface. [[Daysim Installation Guide]]
 
 * Then download and install the bipv-tools.
 
 
-# Preparing Simulation
+## Preparing Simulation
 
 Prepare the Daysim input and output folder as well as the results folder for the angle of incidence corrected result.
 
@@ -17,12 +17,12 @@ In the input folder you should have the following:
 * _py2radiance_data_ folder
 
 
-# Running Simulation
+## Running Simulation
 
 * Run _run_daysim_from_epw.py_ in the chosen configuration. 
 
 
-# Example
+## Example
 
 To get an explanation with an example, check out this: [[Irradiance Simulation Example]].
 
