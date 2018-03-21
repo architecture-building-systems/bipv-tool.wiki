@@ -19,5 +19,11 @@ In the input folder you should have the following:
 
 # Running Simulation
 
-* Run _run_daysim_from_epw.py_
+* Run _run_daysim_from_epw.py_ in the chosen configuration. 
+
+
+# Example
+
+To get an explanation with an example, check out [this](Irradiance Example).
+
 
