@@ -1,6 +1,6 @@
 This example will guide you step by step through the irradiance simulation. The geometry files of your context geometry as well as the sensor points are generated beforehand. One possibility to do this is with Rhino/Grasshopper.
 
-# Simulation Preparation
+## Simulation Preparation
 
 
 * Open __project_folder\input__ where you can see all the files that must be provided for the simulation:
@@ -21,4 +21,9 @@ _The main parameters to change in the __background_geometries.csv__ file are the
 
 ![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/irradiance_code.png)
 
-# Running the simulation
+## Running the simulation
+
+* Run __run_daysim_from_epw.py__, according to the project size, it will take a significant amount of time. If the memory should come to its limits, reduce the number of sensor points and simulate it in two runs.
+* The __direct_project_folder__ is automatically adapted to the __project_folder__ when the simulation runs.
+
+
