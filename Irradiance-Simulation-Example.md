@@ -11,6 +11,13 @@ This example will guide you step by step through the irradiance simulation. The 
 * * you do not need to change anything in the __base.rad__ file or in the __py2radiance_data__ folder
 
 ![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/Irradiance_setup.png)
+_The main parameters to change in the __background_geometries.csv__ file are the RGB values, specularity and roughness. For more details on materials please check out the Radiance documentation.
+
+* Open __run_daysim_from_epw__ to adjust parameters:
+* * Enter the filename of your weatherfile
+* * Set your location and the meridian of your time zone. (This is the longitude for which standard time matches solar time and can be found for example [here](http://www.english-online.at/geography/longitude-latitude/longitude-latitude-time-zones.htm).
+* * The ground albedo value
+* * a_r, the martin/ruiz parameter for angle of incidence dependent reflections from the PV module's surface.
 
 
 
