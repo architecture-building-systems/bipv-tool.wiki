@@ -17,3 +17,5 @@ The Electrical Simulation runs a high-resolution simulation of sub cells, cells,
 
 [[Electrical Simulation]]
 
+## Pre- and Postprocessing
+The simulations do not have a graphical user interface neither a nice visual presentation of the results. Pre- and Postprocessing of data is therefore required. For preprocessing Rhino/Grasshopper is a possible software package to use. Postprocessing and data visualisation can be done in Python, Excel, Rhino/Grasshopper or any other suitable software.
