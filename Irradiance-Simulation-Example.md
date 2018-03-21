@@ -26,4 +26,9 @@ _The main parameters to change in the __background_geometries.csv__ file are the
 * Run __run_daysim_from_epw.py__, according to the project size, it will take a significant amount of time. If the memory should come to its limits, reduce the number of sensor points and simulate it in two runs.
 * The __direct_project_folder__ is automatically adapted to the __project_folder__ when the simulation runs.
 
+## Output
+The main output, which is a file with an irradiance value for each hour of the year for each sensor point can be found in __project_folder/results__
+The individual output files from the daysim simulation can be found in __project_folder/output/sen_dir/res/sen_dir.ill__ or __direct_project_folder/output/sen_dir/res/sen_dir.ill__.
+Depending on your further analysis, copy the required output (aoi_corrected, not_corrected, direct_only) into the input folders of the string_optimisation or the electrical simulation.
+
 
