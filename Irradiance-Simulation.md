@@ -24,6 +24,6 @@ In the input folder you should have the following:
 
 # Example
 
-To get an explanation with an example, check out [this](Irradiance Example).
+To get an explanation with an example, check out [this](Irradiance Simulation Example).
 
 
