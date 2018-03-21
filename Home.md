@@ -2,12 +2,15 @@ Welcome to the Wiki of the bipv simulation tool.
 
 The tool consists of three subtools that are individually described here.
 
-# Irradiance Simulation
+## Irradiance Simulation
+The irradiance Simulation runs the Radiance based daylighting simulation framework Daysim and considers angle of incident dependent reflection losses on the module.
 [[Irradiance Simulation]]
 
-# Layout Optimization
+## Layout Optimization
+The Layout Optimization optimizes the electrical string layout of the PV/BIPV system. A genetic algorithm is used for optimization.
 [[Layout Optimization]]
 
-# Electrical Simulation
+## Electrical Simulation
+The Electrical Simulation runs a high-resolution simulation of sub cells, cells, modules, strings and system and predicts energy yields for a complete year or chosen time frame. 
 [[Electrical Simulation]]
 
