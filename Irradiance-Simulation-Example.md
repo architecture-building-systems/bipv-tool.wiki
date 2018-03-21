@@ -10,6 +10,7 @@ This example will guide you step by step through the irradiance simulation. The 
 * * __geometry.stl__ files with all the geometries you want in your simulation.
 * * you do not need to change anything in the __base.rad__ file or in the __py2radiance_data__ folder
 
+![](bipv-tool/wiki_files/Irradiance_setup.png)
 
 
 
