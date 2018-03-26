@@ -24,6 +24,8 @@ Next to standard python modules, the string optimisation code requires the [deap
 ![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_history.png)
 _History of evolution for an example case._
 
+https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_configuration.PNG
+_After the last generation has evolved, the most optimal solution will be displayed._
 
 
 
