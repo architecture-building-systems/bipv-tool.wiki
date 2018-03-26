@@ -22,9 +22,11 @@ Next to standard python modules, the string optimisation code requires the [deap
 * The most optimized solution will be printed in the console at the end of the script. All module numbers in one sublist /subarray are connected in one string.
 
 ![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_history.png)
+
 _History of evolution for an example case._
 
 ![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_configuration.PNG)
+
 _After the last generation has evolved, the most optimal solution will be displayed._
 
 
