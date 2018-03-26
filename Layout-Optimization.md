@@ -21,7 +21,7 @@ Next to standard python modules, the string optimisation code requires the [deap
 * The performance evolution of the genetic optimization will be plotted as well as saved in a csv file in the data folder.
 * The most optimized solution will be printed in the console at the end of the script. All module numbers in one sublist /subarray are connected in one string.
 
-![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_history.png | width=100)
+![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/output_history.png =100x)
 
 _History of evolution for an example case._
 
