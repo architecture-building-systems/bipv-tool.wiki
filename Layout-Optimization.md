@@ -13,5 +13,9 @@ Next to standard python modules, the string optimisation code requires the [deap
 * * Choose a specific resistivity and a cross section for your cables for the calculation of DC losses
 * * Ultimately, choose the GA parameters that include the crossover probability (cxpb), mutation probability (mutpb), the numbers of generations that should be run and a population size. Note that these parameters can be case specific, include a sensitivity analysis of them in your analysis.
 
+![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/layout_optimization_parameters.png)
+
 * Run __genetic_optimisation.py__
+
+## Results
 
