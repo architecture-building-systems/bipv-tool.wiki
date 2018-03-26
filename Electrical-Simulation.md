@@ -7,7 +7,7 @@ Next to standard python modules the PV Lib module developped [PV performance mod
 
 ## Preparation
 Prepare the simulation by adding the required files into the __electrical_simulation/data__ folder. This includes:
-* The result from the irradiance analysis_ __sen_dir.ill__
+* The result from the irradiance analysis __sen_dir.ill__
 * An energy plus weather file where ambient temperatures are taken from __weather_at_location.epw__
 * A module database file that includes the required modules. __CEC_Modules.csv__
 * A lookup table for the given module. This increases calculation speed since cell-iv curves for given irradiance and temperature values are stored and do not need to be recalculated. The file can grow with every simulation process.
