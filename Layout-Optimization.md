@@ -18,4 +18,8 @@ Next to standard python modules, the string optimisation code requires the [deap
 * Run __genetic_optimisation.py__
 
 ## Results
+* The performance evolution of the genetic optimization will be plotted as well as save in a csv file.
+* The most optimized solution will be printed in the console at the end of the script. All module numbers in one sublist /subarray are connected in one string.
+
+
 
