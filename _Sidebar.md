@@ -2,8 +2,8 @@
 
 * [[Irradiance Simulation]]
 
-* *  [[Daysim Installation Guide]]
-* *  [[Irradiance Simulation Example]]
+  *  [[Daysim Installation Guide]]
+  *  [[Irradiance Simulation Example]]
 
 * [[Layout Optimization]]
 
