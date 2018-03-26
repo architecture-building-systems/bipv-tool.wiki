@@ -51,4 +51,4 @@ Open __modules2array.py__ and set the following parameters:
 After the simulation is prepared, run __modules2array.py__. If you have already run it before and you only want to change cabling lengths, cross sections or the time frame, then set _recalculate=False_ in the functions this will make the simulation faster because the string IV-curves of the previous simulation are used.
 
 ## Results
-The results are on the one hand IV-curve files stored for every string and the total system as well as a yield value and a value for DC losses. *DC yield = yield value - DC losses*. Inverter losses can be added in the post-processing of the output.
+The results are on the one hand IV-curve files stored for every string and the total system as well as a yield value and a value for DC losses. **DC yield = yield value - DC losses**. Inverter losses can be added in the post-processing of the output.
