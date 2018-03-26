@@ -35,7 +35,20 @@ Run the module simulation by running __electrical_simulation.py__. Due to the hi
 # System Simulation
 
 ## Preparation
+Open __modules2array.py__ and set the following parameters:
+* _string_arrangement_, a list of sublists where each sublist represents the modules connected in one string
+* _connected_strings_, in case you simulate series parallel, sublists represent the strings connected in parallel
+* _cable_lengths_, represent the dc cable length of each string
+* _parallel_cable_lengths_, represents the cable lengths between the parallel connections and the inverter
+* _cable_cross_section_, represents the cable cross section area used in the strings
+* _dc_main_cable_cross_section_, represents the cable area between the parallel connections and the inverter
+--> Use one of the options _string_inverter_with_dc_losses()_ , _series_parallel_with_dc_losses()_ and _module_inverter()_ and comment out the others.
+
+![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/module2array.png)
+
 
 ## Run
+After the simulation is prepared, run __modules2array.py__. If you have already run it before and you only want to change cabling lengths, cross sections or the time frame, then set _recalculate=False_ in the functions this will make the simulation faster because the string IV-curves of the previous simulation are used.
 
 ## Results
+The results are on the one hand IV-curve files stored for every string and the total system as well as a yield value and a value for DC losses. *DC yield = yield value - DC losses*. Inverter losses can be added in the post-processing of the output.
