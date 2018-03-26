@@ -12,6 +12,11 @@ Prepare the simulation by adding the required files into the __electrical_simula
 * A module database file that includes the required modules. __CEC_Modules.csv__
 * A lookup table for the given module. This increases calculation speed since cell-iv curves for given irradiance and temperature values are stored and do not need to be recalculated. The file can grow with every simulation process.
 
+![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/electrical_simulation_data.png)
+
+_Files in the data folder_
+
+
 Further set all parameters in the code that are system specific:
 * the number of cells per module, _n_cells_
 * the number of bypass diodes per module, _bypass_diodes_
@@ -20,7 +25,17 @@ Further set all parameters in the code that are system specific:
 * which modules (from to) shall be simulated
 * Further, check that the filename of the weatherfile and the lookup file are correct.
 
+![](https://github.com/architecture-building-systems/bipv-tool/blob/master/wiki_files/electrical_simulation_code.PNG)
+
+_Parameters that are directly set in the python code before running it._
+
 ## Run
 Run the module simulation by running __electrical_simulation.py__. Due to the high resolution on cell or sub cell level, this part of the simulation is the most time consuming. (e.g. 75 modules ~half a day) The results are .pkl files for each module including IV-curves for every hour of the year. They are stored in the __results__ folder.
 
 # System Simulation
+
+## Preparation
+
+## Run
+
+## Results
