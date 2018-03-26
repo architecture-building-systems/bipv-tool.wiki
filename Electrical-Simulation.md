@@ -1,3 +1,6 @@
+# Module Simulation
+In a first step, module IV-curves are simulated for every module at every hour of the year. These module IV-curves are stored, so they do not have to be re-simulated when a sistem is re-evaluated with a new electrical module interconnection scheme.
+
 ## Installation
 Next to standard python modules the PV Lib module developped [PV performance modeling colaborative](https://pvpmc.sandia.gov/applications/pv_lib-toolbox/pv_lib-toolbox-for-python/) needs to be installed. It is available on [git hub](https://github.com/pvlib/pvlib-python). The connection to PV lib python is used to import module data from the CEC database and to calculate i from v values of iv-curves. The tool presented here models shading on a high resolution level, while pv lib does not (MARCH 2018) inlcude detailed shading analyses.
 
@@ -17,8 +20,7 @@ Further set all parameters in the code that are system specific:
 * which modules (from to) shall be simulated
 * Further, check that the filename of the weatherfile and the lookup file are correct.
 
-
-
 ## Run
-* module simulation
-* interconnection of modules
+Run the module simulation by running __electrical_simulation.py__. Due to the high resolution on cell or sub cell level, this part of the simulation is the most time consuming. (e.g. 75 modules ~half a day) The results are .pkl files for each module including IV-curves for every hour of the year. They are stored in the __results__ folder.
+
+# System Simulation
