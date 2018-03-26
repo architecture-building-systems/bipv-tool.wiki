@@ -20,6 +20,7 @@ In the input folder you should have the following:
 ## Running Simulation
 
 * Run __run_daysim_from_epw.py__ in the chosen configuration. 
+* The results will be saved in the output folder. Look at the example to see what files you need to further use for the string layour optimization or the electrical simulation.
 
 
 ## Example
