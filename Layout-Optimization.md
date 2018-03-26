@@ -1,6 +1,15 @@
 ## Installation
 Next to standard python modules, the string optimisation code requires the [deap evolutionary computation framework](https://deap.readthedocs.io/en/master/).
 
-## Preparation
+## Optimization
+* Prepare the input files in the __data__ folder. This includes a file with irradiance results __sen_dir.ill__ which is an output of the irradiance simulation and a sensor point list __sen_dir.csv__ that was previously already an input for the irradiance simulation.
 
-## Run
+* Open __genetic_optimisation.py__ and set the parameters according to your problem.
+* * Choose a maximum number of strings that you want to allow, the programm will equally distribute the modules. If, for example, you have a total of 75 modules and you choose ten strings, you will have 5 strings of length 7 and 5 of length 8.
+* * Set module_area, sensor_points_per_module, the module efficiency, module_mpp_voltage and the number_of_modules according to your bipv system and module type.
+* * Choose a time frame, when you want to run your optimization.
+* * Choose a specific resistivity and a cross section for your cables for the calculation of DC losses
+* * Ultimately, choose the GA parameters that include the crossover probability (cxpb), mutation probability (mutpb), the numbers of generations that should be run and a population size. Note that these parameters can be case specific, include a sensitivity analysis of them in your analysis.
+
+* Run __genetic_optimisation.py__
+
